@@ -11,7 +11,10 @@ public class log {
 public void logs() {
 		
 	System.out.println("login code executed");	
+
+	testlogin
 		
 	}
 
 }
+
